@@ -1,0 +1,14 @@
+{
+    "workbench.colorCustomizations": {
+        "activityBar.activeBackground": "#de0bf1",
+        "activityBar.background": "#de0bf1",
+        "sash.hoverBorder": "#de0bf1",
+        "statusBar.background": "#b109c0",
+        "statusBarItem.hoverBackground": "#de0bf1",
+        "statusBarItem.remoteBackground": "#b109c0",
+        "titleBar.activeBackground": "#b109c0",
+        "titleBar.inactiveBackground": "#b109c099"
+    },
+    "peacock.color": "#b109c0",
+    "liveServer.settings.port": 5501
+}
